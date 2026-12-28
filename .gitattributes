@@ -1,0 +1,3 @@
+*.html text eol=crlf
+*.css text eol=crlf
+*.scss text eol=crlf
